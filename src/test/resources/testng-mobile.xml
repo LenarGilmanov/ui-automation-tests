@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Android UI" verbose="1" parallel="none">
+    <test name="Wikipedia"><classes><class name="com.example.tests.mobile.WikiTests"/></classes></test>
+</suite>
